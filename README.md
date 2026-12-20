@@ -55,9 +55,6 @@ Each notebook follows the same lab-time workflow:
 ## Notebook list
 
 - [Neighbourhoods & Health group project](ML_Group_Project.ipynb)
-
-## Notebook list
-
 - [00 — Lab reference](00_lab_reference.ipynb)
 - [01 — Loops and state](01_loops_and_state.ipynb)
 - [02 — Trees and DFS](02_trees_and_dfs.ipynb)
