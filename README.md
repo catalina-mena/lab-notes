@@ -1,5 +1,11 @@
 # Lab Notes
 
+A collection of Python learning notes and worked examples, plus a featured group machine-learning project.
+
+## Featured project
+
+[**Neighbourhoods & Health: predicting municipality-level mental-health risk**](ML_Group_Project.ipynb) is a group project comparing Ridge Regression and Random Forest models to explore whether access to everyday services adds predictive value beyond socioeconomic indicators and urban density. It uses municipality-level modeled health estimates; its results are predictive associations, not causal findings or individual diagnoses. See the notebook for methodology, evaluation, visual analysis, and limitations.
+
 Open [the lab reference](00_lab_reference.ipynb) first. It is a compact
 decision guide that links to the worked examples in this folder. These
 notebooks are a cleaned, lab-ready version of the pasted notes—not a
@@ -13,8 +19,6 @@ Each notebook follows the same lab-time workflow:
 4. **Try it** — run a small, editable example.
 
 ## I need to → quick tool → notebook
-
-Use the wording closest to your lab question, then click the notebook.
 
 | I need to… | Quick tool | Open |
 | --- | --- | --- |
@@ -49,6 +53,8 @@ Use the wording closest to your lab question, then click the notebook.
 | label, scale, or clear a plot | `plt.xlabel`, `plt.ylabel`, `plt.title`, `plt.xscale`, `plt.clf()` | [NumPy random walks](03_numpy_random_walks.ipynb) |
 
 ## Notebook list
+
+- [Neighbourhoods ## Notebook list Health group project](ML_Group_Project.ipynb)
 
 - [00 — Lab reference](00_lab_reference.ipynb)
 - [01 — Loops and state](01_loops_and_state.ipynb)
